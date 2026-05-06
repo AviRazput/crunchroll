@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0b0d" />
+    <title>Crunchroll — Premium Indian Snacks</title>
+    <meta
+      name="description"
+      content="Crunchroll — premium handcrafted snacks. Clean flavors, crisp texture, fast delivery."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@500;600&family=Playfair+Display:opsz,wght@5..120,500;5..120,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Crunchroll home">
+          <img class="brand-logo" src="./assets/logo.png" alt="Crunchroll" />
+          <span class="brand-wordmark" aria-hidden="true">Crunchroll</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary">
+          <a href="#products">Shop</a>
+          <a href="#about">About</a>
+          <a href="#footer">Support</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn hamburger" type="button" data-nav-open aria-label="Open menu">
+            <span class="icon-lines" aria-hidden="true"></span>
+          </button>
+
+          <button class="icon-btn cart-btn" type="button" data-cart-open aria-label="Open cart">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M7 7h14l-2 10H9L7 7Z" />
+                <path d="M7 7 6 3H3" />
+                <path d="M9.5 21a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4Z" />
+                <path d="M18 21a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4Z" />
+              </svg>
+            </span>
+            <span class="badge" data-cart-count aria-label="Cart items">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile drawer nav -->
+    <div class="backdrop" data-nav-backdrop hidden></div>
+    <aside class="drawer" data-nav-drawer aria-label="Menu" aria-hidden="true">
+      <div class="drawer-top">
+        <div class="drawer-title">Menu</div>
+        <button class="icon-btn" type="button" data-nav-close aria-label="Close menu">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </span>
+        </button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile">
+        <a href="#products" data-nav-link>Shop</a>
+        <a href="#about" data-nav-link>About</a>
+        <a href="#footer" data-nav-link>Support</a>
+      </nav>
+      <div class="drawer-meta">
+        <div class="pill">Handcrafted</div>
+        <div class="pill">Fresh batches</div>
+        <div class="pill">Pan-India delivery</div>
+      </div>
+    </aside>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="kicker">Premium Indian savouries</div>
+            <h1 class="hero-title">
+              Crunchroll,<br />
+              <span class="hero-em">crafted</span> for the modern palate.
+            </h1>
+            <p class="hero-subtitle">
+              Small batches. Balanced spice. A clean, premium crunch.
+            </p>
+
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#products">Shop bestsellers</a>
+              <a class="btn btn-ghost" href="#about">About</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Product collage">
+            <figure class="hero-shot">
+              <img src="./hero/hero.jpg" alt="Crunchroll assortment" loading="eager" />
+            </figure>
+            <div class="glow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust">
+        <div class="container trust-inner">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">✦</div>
+            <div class="trust-text">
+              <div class="trust-title">Handcrafted</div>
+              <div class="trust-sub">Small-batch</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">⌁</div>
+            <div class="trust-text">
+              <div class="trust-title">Crisp & fresh</div>
+              <div class="trust-sub">Stays crunchy</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">⟡</div>
+            <div class="trust-text">
+              <div class="trust-title">Gift-ready</div>
+              <div class="trust-sub">Premium packs</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">⟢</div>
+            <div class="trust-text">
+              <div class="trust-title">Fast delivery</div>
+              <div class="trust-sub">Pan‑India</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Shop</h2>
+              <p class="section-subtitle">Curated, premium snacks.</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-ghost btn-small" type="button" data-scroll-to="#about">Why us</button>
+            </div>
+          </div>
+
+          <div class="products-grid" data-products></div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-alt">
+        <div class="container about-grid">
+          <div class="about-copy">
+            <h2 class="section-title">Made with intention.</h2>
+            <p class="about-text">
+              Premium packaging, clean flavors, and a crunch that lasts.
+            </p>
+            <div class="about-points">
+              <div class="point">
+                <div class="point-title">Clean, premium profile</div>
+                <div class="point-sub">Minimal, modern taste.</div>
+              </div>
+              <div class="point">
+                <div class="point-title">Fresh-batch mindset</div>
+                <div class="point-sub">Packed for crunch.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-top">
+              <div class="about-badge">Signature</div>
+              <div class="about-stat">
+                <div class="stat-big">4.8</div>
+                <div class="stat-small">avg. rating</div>
+              </div>
+            </div>
+            <div class="about-card-body">
+              <div class="quote">
+                “Perfect with chai. Premium packaging and the crunch stays fresh.”
+              </div>
+              <div class="quote-meta">— Customers across India</div>
+            </div>
+            <div class="about-card-bottom">
+              <a class="btn btn-primary btn-wide" href="#products">Explore products</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-mark">
+            <img src="./assets/logo.png" alt="Crunchroll" />
+            <div>
+              <div class="footer-name">Crunchroll</div>
+              <div class="footer-tag">Premium Indian snacks</div>
+            </div>
+          </div>
+          <div class="footer-note">© <span data-year></span> Crunchroll. All rights reserved.</div>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <div class="footer-title">Shop</div>
+            <a href="#products">Bestsellers</a>
+            <a href="#products">Gift packs</a>
+            <a href="#products">New</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-title">Company</div>
+            <a href="#about">About</a>
+            <a href="#footer">Shipping</a>
+            <a href="#footer">Support</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-title">Social</div>
+            <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://x.com" target="_blank" rel="noreferrer">X</a>
+            <a href="https://youtube.com" target="_blank" rel="noreferrer">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cart drawer -->
+    <div class="cart-backdrop" data-cart-backdrop hidden></div>
+    <aside class="cart" data-cart aria-label="Cart" aria-hidden="true">
+      <div class="cart-head">
+        <div>
+          <div class="cart-title">Your cart</div>
+          <div class="cart-sub" data-cart-sub>Ready when you are.</div>
+        </div>
+        <button class="icon-btn" type="button" data-cart-close aria-label="Close cart">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <div class="cart-body">
+        <div class="cart-empty" data-cart-empty hidden>
+          <div class="empty-title">Cart is empty</div>
+          <div class="empty-sub">Add something crisp to get started.</div>
+          <a class="btn btn-primary btn-wide" href="#products" data-cart-shop>Shop products</a>
+        </div>
+
+        <div class="cart-items" data-cart-items></div>
+      </div>
+
+      <div class="cart-foot">
+        <div class="cart-row">
+          <div class="muted">Subtotal</div>
+          <div class="subtotal" data-cart-subtotal>₹0</div>
+        </div>
+        <button class="btn btn-primary btn-wide" type="button" data-checkout>
+          Checkout
+          <span class="btn-suffix" data-checkout-suffix>— ₹0</span>
+        </button>
+        <div class="cart-fineprint">Shipping & taxes calculated at checkout.</div>
+      </div>
+    </aside>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

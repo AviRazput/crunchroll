@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+
+# OS / editors
+.vscode/
+.idea/
+
+# Local-only
+*.log
+
